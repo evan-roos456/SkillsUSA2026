@@ -1,0 +1,15 @@
+{
+  "Admin": {
+    "name": "Admin",
+    "password": "SuperDuperSecureAdminPassword",
+    "balance": 500,
+    "transactions": [
+      {
+        "amount": 500,
+        "type": "deposit",
+        "date": "Wed Apr 08 2026 11:53:01 GMT-0600 (Mountain Daylight Time)",
+        "balance": 0
+      }
+    ]
+  }
+}
